@@ -4,6 +4,7 @@
     "npm:@sveltejs/vite-plugin-svelte@^7.3.1": "7.3.3_svelte@5.60.2_vite@8.4.2_@types+node@26.6.12",
     "npm:@tsconfig/svelte@^5.0.9": "5.0.9",
     "npm:@types/node@^26.6.6": "26.6.12",
+    "npm:sv-router@0.20": "0.20.0_svelte@5.60.2_vite@8.4.2",
     "npm:svelte-check@^4.7.8": "4.7.9_svelte@5.60.2_typescript@6.0.3",
     "npm:svelte@^5.59.1": "5.60.2",
     "npm:typescript@~6.0.3": "6.0.3",
@@ -359,6 +360,18 @@
     "source-map-js@1.3.0": {
       "integrity": "sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q=="
     },
+    "sv-router@0.20.0_svelte@5.60.2_vite@8.4.2": {
+      "integrity": "sha512-6RXNPKGVPfhOgwUSHigZcCKHBnW7t7cOuQaaKEsCZ9C0Xm1kiBfFKNlaq3gDog/PL8/Vi23JHyy0Q3m+6kjNMw==",
+      "dependencies": [
+        "esm-env",
+        "svelte",
+        "vite"
+      ],
+      "optionalPeers": [
+        "vite"
+      ],
+      "bin": true
+    },
     "svelte-check@4.7.9_svelte@5.60.2_typescript@6.0.3": {
       "integrity": "sha512-hr1mKIZOdY9JSBt1KC7GoWMJbZr6x95wzdFxMOObACSf+Z8tBEr6dp+xpPuAQm3/YwTXQULUVMKDyyWqR7aPBw==",
       "dependencies": [
@@ -445,6 +458,7 @@
         "npm:@sveltejs/vite-plugin-svelte@^7.3.1",
         "npm:@tsconfig/svelte@^5.0.9",
         "npm:@types/node@^26.6.6",
+        "npm:sv-router@0.20",
         "npm:svelte-check@^4.7.8",
         "npm:svelte@^5.59.1",
         "npm:typescript@~6.0.3",
