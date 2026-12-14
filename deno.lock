@@ -1,9 +1,11 @@
 {
   "version": "5",
   "specifiers": {
+    "npm:@fontsource-variable/instrument-sans@^5.3.1": "5.3.1",
     "npm:@sveltejs/vite-plugin-svelte@^7.3.1": "7.3.3_svelte@5.60.2_vite@8.4.2_@types+node@26.6.12",
     "npm:@tsconfig/svelte@^5.0.9": "5.0.9",
     "npm:@types/node@^26.6.6": "26.6.12",
+    "npm:phosphor-icons-svelte@^2.1.0": "2.1.0_svelte@5.60.2",
     "npm:sv-router@0.20": "0.20.0_svelte@5.60.2_vite@8.4.2",
     "npm:svelte-check@^4.7.8": "4.7.9_svelte@5.60.2_typescript@6.0.3",
     "npm:svelte@^5.59.1": "5.60.2",
@@ -11,6 +13,9 @@
     "npm:vite@^8.4.0": "8.4.2_@types+node@26.6.12"
   },
   "npm": {
+    "@fontsource-variable/instrument-sans@5.3.1": {
+      "integrity": "sha512-wzGCv+XcXpLmEGHols6perKNHgP9yzf4Qvrr2Q7z10wb2SxAHmYJDsVzXSGhBrabKMalfFHBC0zOIL6MiGkK9A=="
+    },
     "@jridgewell/gen-mapping@0.3.13": {
       "integrity": "sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==",
       "dependencies": [
@@ -308,6 +313,12 @@
     "obug@3.0.0": {
       "integrity": "sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw=="
     },
+    "phosphor-icons-svelte@2.1.0_svelte@5.60.2": {
+      "integrity": "sha512-gTNxjkc3Wth5stZuVrMWrP07Obv5wUxg9zAqe2tujnLIKa+RaVWNgjOzR+Y9RE3l7bV1PN7dGcBAWR+ps7HA+Q==",
+      "dependencies": [
+        "svelte"
+      ]
+    },
     "picocolors@1.1.1": {
       "integrity": "sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA=="
     },
@@ -455,9 +466,11 @@
   "workspace": {
     "packageJson": {
       "dependencies": [
+        "npm:@fontsource-variable/instrument-sans@^5.3.1",
         "npm:@sveltejs/vite-plugin-svelte@^7.3.1",
         "npm:@tsconfig/svelte@^5.0.9",
         "npm:@types/node@^26.6.6",
+        "npm:phosphor-icons-svelte@^2.1.0",
         "npm:sv-router@0.20",
         "npm:svelte-check@^4.7.8",
         "npm:svelte@^5.59.1",

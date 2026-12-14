@@ -1,0 +1,52 @@
+/* TODO: Make this have more reset stuff if needed (probably) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    color-scheme: dark;
+
+    --color-bg: #120b06;
+    --color-surface: #2b1f17;
+    --color-text: #f6ddcd;
+    --color-text-muted: #977e6e;
+    --color-text-dark: #14100e;
+    --color-primary: #ff9f50;
+    --color-secondary: #edc479;
+    --color-accent: #ef7264;
+
+    --font-main: 'Instrument Sans Variable', sans-serif;
+    --font-size-normal: 1rem;
+    --font-size-heading: 4rem;
+
+    --font-weight-light: 350;
+    --font-weight-normal: 500;
+    --font-weight-bold: 700;
+}
+
+body {
+    font-family: var(--font-main);
+    font-size: var(--font-size-normal);
+    font-weight: var(--font-weight-normal);
+
+    background: var(--color-bg);
+    color: var(--color-text);
+}
+
+/* blame svelte, bpeculiar shenanigans */
+#app {
+    display: flex;
+    min-height: 100dvh;
+}
+
+h1 {
+    font-size: var(--font-size-heading);
+    font-weight: var(--font-weight-bold);
+    line-height: 1; /* yeah yeah hardcoded values shut up -hazel */
+}
+
+p {
+    line-height: 1.4;
+}
