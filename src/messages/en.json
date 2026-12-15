@@ -1,0 +1,12 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "mender_branding":"Mender",
+  "translationnote1":"Do not change Mender in any translated keys, as it is a brand name",
+
+  "submission_description": "Easily detect Scratch, TurboWarp, and PenguinMod projects made with AI. Upload a file (or paste a link) to get started!",
+  "submission_filedrop_hint": "Click or drop a project file...",
+  "submission_filedrop_hint_mobile": "Tap to select a project file...",
+  "submission_link_hint": "Paste a link to a project...",
+  "submission_submit": "Check",
+  "submission_filedrop_unsupportedfiletypes": "Unsupported filetype! Try {f}."
+}

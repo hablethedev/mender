@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { m } from '../lib/paraglide/messages';
   import IconFileArrowUpFill from "phosphor-icons-svelte/IconFileArrowUpFill.svelte";
   import IconXRegular from "phosphor-icons-svelte/IconXRegular.svelte";
 
@@ -52,12 +53,12 @@
     <IconFileArrowUpFill />
     <span class="hint" aria-live="polite">
       {#if rejected}
-        That file type isn't supported. Use {formats}.
+        {m.submission_filedrop_unsupportedfiletypes({f:formats})}
       {:else if file}
         {file.name}
       {:else}
-        <span class="click">Click or drop a project file</span>
-        <span class="tap">Tap to choose a project file</span>
+        <span class="click">{m.submission_filedrop_hint()}</span>
+        <span class="tap">{m.submission_filedrop_hint_mobile}</span>
       {/if}
     </span>
   </label>

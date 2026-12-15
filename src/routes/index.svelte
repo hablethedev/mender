@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { m } from '../lib/paraglide/messages';
   import IconArrowRightFill from "phosphor-icons-svelte/IconArrowRightFill.svelte";
   import IconGithubLogoFill from "phosphor-icons-svelte/IconGithubLogoFill.svelte";
   import UploadZone from "../lib/UploadZone.svelte";
@@ -25,8 +26,8 @@
 
 <main>
   <header>
-    <h1>Mender</h1>
-    <p>There's a lot of Scratch, TurboWarp, and PenguinMod projects out there. Want to know if one was made with AI assistance? Upload it here and we'll tell you!</p>
+    <h1>{m.mender_branding()}</h1>
+    <p>{m.submission_description()}</p>
   </header>
 
   <UploadZone {file} onchange={pickFile} />
@@ -35,7 +36,7 @@
     <input
       type="url"
       aria-label="Project link"
-      placeholder="Paste a link to a project."
+      placeholder="{m.submission_link_hint()}"
       required={!file}
       bind:value={link}
       oninput={() => (file = null)}
