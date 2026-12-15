@@ -11,7 +11,7 @@ permissions:
   id-token: write
 
 jobs:
-  test:
+  gh-pages:
     runs-on: ubuntu-latest
 
     environment:
