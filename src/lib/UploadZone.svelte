@@ -58,7 +58,7 @@
         {file.name}
       {:else}
         <span class="click">{m.submission_filedrop_hint()}</span>
-        <span class="tap">{m.submission_filedrop_hint_mobile}</span>
+        <span class="tap">{m.submission_filedrop_hint_mobile()}</span>
       {/if}
     </span>
   </label>
