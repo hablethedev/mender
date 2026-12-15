@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@fontsource-variable/instrument-sans": "^5.3.1",
+    "@inlang/paraglide-js": "^3.5.1",
     "phosphor-icons-svelte": "^2.1.0",
     "sv-router": "^0.20.0"
   },
