@@ -9,4 +9,5 @@ export default defineConfig({
     svelte(),
     router()
   ],
+  base: process.env.VITE_BASE_PATH ?? '/'
 })
