@@ -1,8 +1,31 @@
+@import "@fontsource-variable/instrument-sans";
+
 /* TODO: Make this have more reset stuff if needed (probably) */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+button,
+input {
+    border: 0;
+    background: none;
+    font: inherit;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+}
+
+:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
 }
 
 :root {
@@ -18,12 +41,17 @@
     --color-accent: #ef7264;
 
     --font-main: 'Instrument Sans Variable', sans-serif;
+    --font-size-small: 0.75rem;
+    --font-size-medium: 0.8125rem;
     --font-size-normal: 1rem;
     --font-size-heading: 4rem;
 
     --font-weight-light: 350;
     --font-weight-normal: 500;
     --font-weight-bold: 700;
+
+    --radius-small: 0.25rem;
+    --radius-large: 0.5rem;
 }
 
 body {
