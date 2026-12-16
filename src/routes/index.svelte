@@ -56,7 +56,7 @@
   main {
     display: grid;
     gap: 0.5rem;
-    width: min(100% - 3rem, 28.125rem);
+    width: min(100% - 3rem, 40rem);
     margin: auto;
     padding-block: 1.5rem;
   }
@@ -79,7 +79,7 @@
 
   input,
   button {
-    height: 1.7rem;
+    height: 2.25rem;
     border: 1px solid transparent;
     border-radius: var(--radius-small);
     font-size: var(--font-size-small);
@@ -110,7 +110,7 @@
     gap: 0.375rem;
     justify-self: end;
     min-width: 8rem;
-    padding-inline: 0.25rem;
+    padding-inline: 0.5rem;
     border-color: var(--color-primary);
     background: var(--color-surface);
   }

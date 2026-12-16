@@ -77,8 +77,16 @@
     initial-value: 0deg;
   }
 
+  @property --outline {
+    syntax: "<color>";
+    inherits: false;
+    initial-value: #4a3628;
+  }
+
   .zone {
     --outline: #4a3628;
+
+    transition: --outline 0.15s ease;
 
     position: relative;
     border: 1px solid transparent;
@@ -207,7 +215,7 @@
 
   @media (min-width: 40rem) {
     label {
-      min-height: 12rem;
+      min-height: 20rem;
     }
   }
 </style>
